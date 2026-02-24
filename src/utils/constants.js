@@ -1,5 +1,5 @@
-export const API_BASE_URL = 'https://taylor-backend.vercel.app/api';
-export const SOCKET_URL = 'https://taylor-backend.vercel.app';
+export const API_BASE_URL = 'https://taylor-backend.onrender.com/api';
+export const SOCKET_URL = 'https://taylor-backend.onrender.com/';
 
 export const ROLES = { CUSTOMER: 'customer', TAILOR: 'tailor', ADMIN: 'admin' };
 
