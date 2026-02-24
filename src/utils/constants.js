@@ -1,5 +1,5 @@
-export const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
-export const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+export const API_BASE_URL = 'https://taylor-backend.vercel.app/api';
+export const SOCKET_URL = 'https://taylor-backend.vercel.app';
 
 export const ROLES = { CUSTOMER: 'customer', TAILOR: 'tailor', ADMIN: 'admin' };
 
